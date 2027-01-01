@@ -10,7 +10,7 @@ require (
 	github.com/lib/pq v1.12.3
 	github.com/micromdm/nanolib v0.5.2
 	github.com/peterbourgon/diskv/v3 v3.0.1
-	github.com/smallstep/pkcs7 v0.2.3
+	github.com/smallstep/pkcs7 v0.3.0
 )
 
 require (
